@@ -1,0 +1,167 @@
+/*
+   EHA Notepadqq Dark
+   Theme for Notepadqq / CodeMirror 5
+   Filename should match the theme name: eha-notepadqq-dark.css
+*/
+
+.cm-s-eha-notepadqq-dark.CodeMirror {
+  color: #DCDCDC;
+  background: #111111;
+}
+
+.cm-s-eha-notepadqq-dark .CodeMirror-gutters {
+  background: #181818;
+  border-right: 1px solid #181818;
+}
+
+.cm-s-eha-notepadqq-dark .CodeMirror-linenumber {
+  color: #8A8A8A;
+}
+
+.cm-s-eha-notepadqq-dark .CodeMirror-activeline .CodeMirror-linenumber {
+  color: #E0E0E0;
+}
+
+.cm-s-eha-notepadqq-dark .CodeMirror-cursor {
+  border-left: 1px solid #FFFFFF;
+}
+
+.cm-s-eha-notepadqq-dark .CodeMirror-selected {
+  background: #245B8266;
+}
+
+.cm-s-eha-notepadqq-dark.CodeMirror-focused .CodeMirror-selected {
+  background: #245B82;
+}
+
+.cm-s-eha-notepadqq-dark .CodeMirror-activeline-background {
+  background: #000000;
+}
+
+.cm-s-eha-notepadqq-dark .CodeMirror-matchingbracket {
+  color: #FFFFFF !important;
+  background: #0E4583;
+  outline: 1px solid #0E4583;
+}
+
+.cm-s-eha-notepadqq-dark .CodeMirror-nonmatchingbracket {
+  color: #FF3333;
+}
+
+.cm-s-eha-notepadqq-dark .CodeMirror-ruler {
+  border-left: 1px solid #464646;
+}
+
+/* Whitespace, indentation guides, and subtle delimiters */
+.cm-s-eha-notepadqq-dark .CodeMirror-space,
+.cm-s-eha-notepadqq-dark .CodeMirror-tab,
+.cm-s-eha-notepadqq-dark .cm-punctuation {
+  color: #DCDCDC;
+}
+
+.cm-s-eha-notepadqq-dark .CodeMirror-whitespace,
+.cm-s-eha-notepadqq-dark .cm-trailing-space,
+.cm-s-eha-notepadqq-dark .cm-indent {
+  color: #464646;
+}
+
+/* Comments */
+.cm-s-eha-notepadqq-dark .cm-comment {
+  color: #57A64A;
+}
+
+/* Keywords and storage */
+.cm-s-eha-notepadqq-dark .cm-keyword,
+.cm-s-eha-notepadqq-dark .cm-operator,
+.cm-s-eha-notepadqq-dark .cm-builtin {
+  color: #569CD6;
+}
+
+/* Strings and string-like values */
+.cm-s-eha-notepadqq-dark .cm-string,
+.cm-s-eha-notepadqq-dark .cm-string-2 {
+  color: #D69D85;
+}
+
+/* Escapes and placeholders */
+.cm-s-eha-notepadqq-dark .cm-escape,
+.cm-s-eha-notepadqq-dark .cm-atom,
+.cm-s-eha-notepadqq-dark .cm-quote {
+  color: #569CD6;
+}
+
+/* Numbers */
+.cm-s-eha-notepadqq-dark .cm-number {
+  color: #B5CEA8;
+}
+
+/* Functions and definitions */
+.cm-s-eha-notepadqq-dark .cm-def {
+  color: #DCDCAA;
+}
+
+/* Types, classes, interfaces, and enums */
+.cm-s-eha-notepadqq-dark .cm-type,
+.cm-s-eha-notepadqq-dark .cm-class,
+.cm-s-eha-notepadqq-dark .cm-qualifier {
+  color: #4EC9B0;
+}
+
+/* Variables, parameters, and object properties */
+.cm-s-eha-notepadqq-dark .cm-variable,
+.cm-s-eha-notepadqq-dark .cm-variable-2,
+.cm-s-eha-notepadqq-dark .cm-property {
+  color: #DCDCDC;
+}
+
+.cm-s-eha-notepadqq-dark .cm-variable-3 {
+  color: #569CD6;
+}
+
+/* Markup: tags, attributes, and headings */
+.cm-s-eha-notepadqq-dark .cm-tag {
+  color: #569CD6;
+}
+
+.cm-s-eha-notepadqq-dark .cm-attribute {
+  color: #9CDCFE;
+}
+
+.cm-s-eha-notepadqq-dark .cm-header {
+  color: #569CD6;
+  font-weight: bold;
+}
+
+/* Markup emphasis and diff tokens */
+.cm-s-eha-notepadqq-dark .cm-strong {
+  color: #569CD6;
+  font-weight: bold;
+}
+
+.cm-s-eha-notepadqq-dark .cm-em {
+  font-style: italic;
+}
+
+.cm-s-eha-notepadqq-dark .cm-positive,
+.cm-s-eha-notepadqq-dark .cm-inserted {
+  color: #57A64A;
+}
+
+.cm-s-eha-notepadqq-dark .cm-negative,
+.cm-s-eha-notepadqq-dark .cm-deleted {
+  color: #D62525;
+}
+
+.cm-s-eha-notepadqq-dark .cm-change,
+.cm-s-eha-notepadqq-dark .cm-modified {
+  color: #569CD6;
+}
+
+/* Preprocessor/meta tokens and invalid text */
+.cm-s-eha-notepadqq-dark .cm-meta {
+  color: #9B9B9B;
+}
+
+.cm-s-eha-notepadqq-dark .cm-error {
+  color: #FF3333;
+}
