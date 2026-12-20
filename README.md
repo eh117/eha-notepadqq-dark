@@ -9,6 +9,6 @@ On Linux, run:
     ./install-linux.sh
 
 > ![NOTE]
->The script installs the theme into Notepadqq’s system theme directory and requires `sudo`.
+> The script installs the theme into Notepadqq’s system theme directory and requires `sudo`.
 
 Then restart Notepadqq, and select **eha-notepadqq-dark** in the Appearance preferences.
